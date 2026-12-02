@@ -1,6 +1,8 @@
 # BK-EVAL (Buddhist Canon Knowledge Evaluation Dataset) 
 佛典知識評測資料集 
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24739824.svg)](https://doi.org/10.5281/zenodo.24739824)
+
 本資料集為系統評估大語言模型（LLM）對佛教大藏經知識的記憶準確性為設立。
 大藏經為佛教思想與實踐的核心文獻，其引用精確性對學術研究至關重要。然而，LLM 常出現「幻覺」現象，誤引或虛構經文內容，影響其在佛學應用的可靠性。為此，本研究建立三層級評估框架──「經典基本資料」、「經文摘要」、「全文內容」，並依 CBETA 閱讀與引用頻率，選取「常用核心」、「日常修行」、「常用儀軌」、「少用」四類經典為測試對象。建立此資料集。
 
@@ -202,7 +204,7 @@ for work in works:
 ## 作者 Authors
 
 - 洪振洲博士 (Hung, Jen-Jou)：法鼓文理學院佛教學系 教授／AI人文社科創新與數位典藏研究中心 中心顧問
-- 吳怡輝 (Wu, Yi-Huei)：法鼓文理學院 AI人文社科創新與數位典藏研究中心 專案助理
+- 吳怡輝 (Wu, Jeff Yi-Huei)：法鼓文理學院 AI人文社科創新與數位典藏研究中心 專案助理
 
 本資料集由圖書資訊館數位典藏組建立（v1.0.0，2025-11-27）。該組於 2026 年 8 月改制為 AI人文社科創新與數位典藏研究中心，由中心繼續維護本資料集。
 
@@ -223,13 +225,17 @@ If you use this dataset, please cite it as below. The "Cite this repository" but
 ```
 @dataset{bkeval_2025,
   title={BK-EVAL: Buddhist Canon Knowledge Evaluation Dataset},
-  author={Hung, Jen-Jou and Wu, Yi-Huei},
+  author={Hung, Jen-Jou and Wu, Jeff Yi-Huei},
   year={2025},
   version={1.0.0},
   publisher={Zenodo},
-  url={https://github.com/DILA-edu/BK-EVAL}
+  doi={10.5281/zenodo.24739825},
+  url={https://doi.org/10.5281/zenodo.24739825}
 }
 ```
+
+- 本版本 v1.0.0 DOI / Version DOI: [10.5281/zenodo.24739825](https://doi.org/10.5281/zenodo.24739825)
+- 所有版本 DOI（永遠指向最新版）/ Concept DOI (all versions, resolves to the latest): [10.5281/zenodo.24739824](https://doi.org/10.5281/zenodo.24739824)
 
 ## 更新紀錄 Changelog
 

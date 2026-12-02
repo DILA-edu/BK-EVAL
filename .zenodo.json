@@ -8,7 +8,7 @@
       "affiliation": "Dharma Drum Institute of Liberal Arts"
     },
     {
-      "name": "Wu, Yi-Huei",
+      "name": "Wu, Jeff Yi-Huei",
       "affiliation": "Dharma Drum Institute of Liberal Arts"
     }
   ],
@@ -19,15 +19,16 @@
     "Buddhist Canon",
     "CBETA",
     "large language models",
+    "LLM",
     "LLM evaluation",
     "hallucination",
     "benchmark",
-    "digital humanities",
     "佛典",
     "大藏經",
     "Traditional Chinese",
     "繁體中文",
-    "zh-TW"
+    "zh-TW",
+    "digital humanities"
   ],
   "related_identifiers": [
     {
