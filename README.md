@@ -204,6 +204,10 @@ for work in works:
 - 洪振洲博士 (Hung, Jen-Jou)：法鼓文理學院佛教學系 教授／AI人文社科創新與數位典藏研究中心 中心顧問
 - 吳怡輝 (Wu, Yi-Huei)：法鼓文理學院 AI人文社科創新與數位典藏研究中心 專案助理
 
+本資料集由圖書資訊館數位典藏組建立（v1.0.0，2025-11-27）。該組於 2026 年 8 月改制為 AI人文社科創新與數位典藏研究中心，由中心繼續維護本資料集。
+
+The Digital Archives Section of the DILA Library and Information Center made this dataset (v1.0.0, 2025-11-27). In August 2026, the section became the AI人文社科創新與數位典藏研究中心 (AI Center), which now maintains the dataset.
+
 ## 授權說明 License
 
 本資料集採用 [創用 CC 姓名標示─非商業性─相同方式分享 4.0 國際](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hant) 授權條款（CC BY-NC-SA 4.0）。全文見 [`LICENSE`](LICENSE)。
