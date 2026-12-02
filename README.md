@@ -12,6 +12,7 @@ This dataset is designed to systematically evaluate the accuracy of Large Langua
 |------|------|
 | 資料集名稱 | 大型語言模型對佛教大藏經知識記憶能力之評估資料集 |
 | 版本 | 1.0.0 |
+| 語言 Language | 繁體中文 Traditional Chinese (zh-TW) |
 | 建立日期 | 2025-11-27 |
 | 經典總數 | 40 部 |
 | 題目總數 | 520 題 |
@@ -198,24 +199,39 @@ for work in works:
 - 經典元資料來自 CBETA Authority Database
 - 經文內容來自 CBETA 電子佛典集成
 
+## 作者 Authors
+
+- 洪振洲博士 (Hung, Jen-Jou)：法鼓文理學院佛教學系 教授／AI人文社科創新與數位典藏研究中心 中心顧問
+- 吳怡輝 (Wu, Yi-Huei)：法鼓文理學院 AI人文社科創新與數位典藏研究中心 專案助理
+
 ## 授權說明 License
 
-本資料集僅供學術研究使用。內容版權歸屬法鼓文理學院數位典藏組。
+本資料集採用 [創用 CC 姓名標示─非商業性─相同方式分享 4.0 國際](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hant) 授權條款（CC BY-NC-SA 4.0）。全文見 [`LICENSE`](LICENSE)。
+
+This dataset is licensed under the [Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License](https://creativecommons.org/licenses/by-nc-sa/4.0/) (CC BY-NC-SA 4.0). See [`LICENSE`](LICENSE) for the full text.
 
 ## 引用 Citation
 
-如使用本資料集，請引用：
+如使用本資料集，請引用下列格式。GitHub 頁面右側的 "Cite this repository" 也提供 APA 與 BibTeX 格式（來自 [`CITATION.cff`](CITATION.cff)）。
+
+If you use this dataset, please cite it as below. The "Cite this repository" button on GitHub also gives APA and BibTeX (from [`CITATION.cff`](CITATION.cff)).
 
 ```
-@dataset{llm_buddhist_canon_eval_2025,
-  title={Buddhist Canon Knowledge Evaluation Dataset},
-  author={DILA Digital Archive Team},
+@dataset{bkeval_2025,
+  title={BK-EVAL: Buddhist Canon Knowledge Evaluation Dataset},
+  author={Hung, Jen-Jou and Wu, Yi-Huei},
   year={2025},
-  version={1.0.0}
+  version={1.0.0},
+  publisher={Zenodo},
+  url={https://github.com/DILA-edu/BK-EVAL}
 }
 ```
 
 ## 更新紀錄 Changelog
+
+### 2026-12-02
+- 授權改為 CC BY-NC-SA 4.0，新增 `LICENSE`、`CITATION.cff`、`.zenodo.json`，以便在 Zenodo 取得 DOI。
+- The license is now CC BY-NC-SA 4.0. Added `LICENSE`, `CITATION.cff` and `.zenodo.json` to get a DOI from Zenodo.
 
 ### 2026-11-16
 - 更正說明 Correction note: [`EvaluationResults/2025-11-28/CORRECTION.md`](EvaluationResults/2025-11-28/CORRECTION.md)

@@ -1,0 +1,39 @@
+{
+  "upload_type": "dataset",
+  "title": "BK-EVAL: Buddhist Canon Knowledge Evaluation Dataset (佛典知識評測資料集)",
+  "description": "<p>BK-EVAL is a dataset for the systematic evaluation of how accurately Large Language Models (LLMs) recall knowledge of the Buddhist Canon (大藏經). It uses a three-tier evaluation framework: Scripture Metadata, Textual Summaries, and Full-text Content. It covers 40 works in four categories (Core Classics, Daily Practice Texts, Common Rituals, Rarely-Used Texts), selected by CBETA reading and citation frequency, with 13 questions per work (520 questions in total).</p><p>Language: Traditional Chinese (zh-TW).</p><p>The repository also contains the evaluation results of the published evaluation campaigns (EvaluationResults/).</p><p>本資料集為系統評估大語言模型（LLM）對佛教大藏經知識的記憶準確性而設立，採「經典基本資料」、「經文摘要」、「全文內容」三層級評估框架，涵蓋 40 部經典、520 題。</p>",
+  "creators": [
+    {
+      "name": "Hung, Jen-Jou",
+      "affiliation": "Dharma Drum Institute of Liberal Arts"
+    },
+    {
+      "name": "Wu, Yi-Huei",
+      "affiliation": "Dharma Drum Institute of Liberal Arts"
+    }
+  ],
+  "license": "cc-by-nc-sa-4.0",
+  "access_right": "open",
+  "language": "zho",
+  "keywords": [
+    "Buddhist Canon",
+    "CBETA",
+    "large language models",
+    "LLM evaluation",
+    "hallucination",
+    "benchmark",
+    "digital humanities",
+    "佛典",
+    "大藏經",
+    "Traditional Chinese",
+    "繁體中文",
+    "zh-TW"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/DILA-edu/BK-EVAL",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}
