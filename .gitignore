@@ -4,3 +4,4 @@
 # OS and editor files
 .DS_Store
 .vscode/settings.json
+.gitignore
