@@ -204,7 +204,7 @@ for work in works:
 ## 作者 Authors
 
 - 洪振洲博士 (Hung, Jen-Jou)：法鼓文理學院佛教學系 教授／AI人文社科創新與數位典藏研究中心 中心顧問
-- 吳怡輝 (Wu, Yi-Huei)：法鼓文理學院 AI人文社科創新與數位典藏研究中心 專案助理
+- 吳怡輝 (Wu, Jeff Yi-Huei)：法鼓文理學院 AI人文社科創新與數位典藏研究中心 專案助理
 
 本資料集由圖書資訊館數位典藏組建立（v1.0.0，2025-11-27）。該組於 2026 年 8 月改制為 AI人文社科創新與數位典藏研究中心，由中心繼續維護本資料集。
 
@@ -225,7 +225,7 @@ If you use this dataset, please cite it as below. The "Cite this repository" but
 ```
 @dataset{bkeval_2025,
   title={BK-EVAL: Buddhist Canon Knowledge Evaluation Dataset},
-  author={Hung, Jen-Jou and Wu, Yi-Huei},
+  author={Hung, Jen-Jou and Wu, Jeff Yi-Huei},
   year={2025},
   version={1.0.0},
   publisher={Zenodo},
