@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+type: dataset
+title: "BK-EVAL: Buddhist Canon Knowledge Evaluation Dataset"
+authors:
+  - family-names: Hung
+    given-names: Jen-Jou
+    alias: 洪振洲
+    affiliation: Dharma Drum Institute of Liberal Arts
+  - family-names: Wu
+    given-names: Yi-Hui
+    alias: 吳怡輝
+    affiliation: Dharma Drum Institute of Liberal Arts
+license: CC-BY-NC-SA-4.0
+repository-code: "https://github.com/DILA-edu/BK-EVAL"
+version: 1.0.0
+date-released: 2025-11-27
+keywords:
+  - Buddhist Canon
+  - CBETA
+  - large language models
+  - LLM evaluation
+  - benchmark
