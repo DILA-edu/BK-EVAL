@@ -14,6 +14,8 @@ authors:
 license: CC-BY-NC-SA-4.0
 repository-code: "https://github.com/DILA-edu/BK-EVAL"
 version: 1.0.0
+languages:
+  - zh
 date-released: 2025-11-27
 keywords:
   - Buddhist Canon
@@ -21,3 +23,6 @@ keywords:
   - large language models
   - LLM evaluation
   - benchmark
+  - Traditional Chinese
+  - 繁體中文
+  - zh-TW

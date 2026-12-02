@@ -12,6 +12,7 @@ This dataset is designed to systematically evaluate the accuracy of Large Langua
 |------|------|
 | 資料集名稱 | 大型語言模型對佛教大藏經知識記憶能力之評估資料集 |
 | 版本 | 1.0.0 |
+| 語言 Language | 繁體中文 Traditional Chinese (zh-TW) |
 | 建立日期 | 2025-11-27 |
 | 經典總數 | 40 部 |
 | 題目總數 | 520 題 |
